@@ -5,11 +5,17 @@ The Vector class is a standard 2D vector class used for a number of things, like
 
 It overloads the following operators:
 `+` with `Vector`
+
 `*` with `Vector`
+
 `*` with `template` scalar
+
 `-` with `Vector`
+
 `/` with `Vector`
+
 `>` with `Vector`
+
 `<` with `Vector`
 
 The greater than comparators are mainly so that you can do code like this:
